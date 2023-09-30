@@ -1,0 +1,9 @@
+Steven is going to the homepage of the website (due October 20th), add a button for each property listing to request a visit (due October 22nd), add a button label "My Properties" in the homepage that a property listing page (due October 23rd) and create an interface for administrators to add and remove a broker's profiles in the system (due October 25th).
+
+Daniel is going to implement and design a search bar (due October 20th), design and implement the form for users to enter availability to visit a property (due October 22nd), develop an interface for brokers to view their listing of their properties (due October 23rd) and develop forms to collect a broker's profile information (due October 25th).
+
+Benjamin is going to help Alexander develop the functionalities to retrieve and display the results of a property search (due October 21st), help Daniel develop an interface for brokers to view their listing of their properties (due October 23rd) and help Alexander implement the backend logic for adding and deleting properties in the database (due October 24th).
+
+Ceyhun is going to implement the backend logic to handle property searches (due October 21st), add buttons and forms to add new properties and delete existing listing in the "My Properties" page (due October 24th) and implement the backend logic to create and remove a broker's profile in the database.
+
+Alexander is going to develop the functionalities to retrieve and display the results of a property search (due October 21st) and implement the backend logic for adding and deleting properties in the database (due October 24th).
